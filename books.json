@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "judul": "Dilan 1990",
+    "penulis": "Pidi Baiq",
+    "penerbit": "Pastel Books",
+    "tahun": 2014
+  },
+  {
+    "judul": "Sisi Tergelap Surga",
+    "penulis": "andika",
+    "penerbit": "Bentang",
+    "tahun": 2022,
+    "id": 3
+  }
+]
